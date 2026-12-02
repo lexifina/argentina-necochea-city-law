@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/necochea/acts",
+ "path": "argentina/buenos-aires/necochea/acts",
+ "acts": 2,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Necochea (SIBOM)",
+ "name": "Necochea",
+ "code": "AR-B-NECOCHEA",
+ "language": "es",
+ "coverage": "2 acts, 2 dated versions from 2025-02-16 to 2026-06-14; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2025-02-16",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Necochea (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
