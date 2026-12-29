@@ -14,8 +14,8 @@ The text is in Spanish, exactly as the source prints it.
 
 | Folder | Ordinance | History |
 | --- | --- | --- |
-| `ordenanza-11687-2025/` | Ordenanza 11687/2025: La determinación, fiscalización, recaudación, calificación de contribuyentes, percepción de todos los tributos, y la aplicación de sancion… | in force 16 February 2025 |
-| `ordenanza-12151-2026/` | Ordenanza 12151/2026: Autorícese al Departamento Ejecutivo a realizar Llamado a ---------------------- Licitación Pública para otorgar en Concesión el Servicio … | in force 14 June 2026 |
+| `ordenanza/2025/11687/` | Ordenanza 11687/2025: La determinación, fiscalización, recaudación, calificación de contribuyentes, percepción de todos los tributos, y la aplicación de sancion… | in force 16 February 2025 |
+| `ordenanza/2026/12151/` | Ordenanza 12151/2026: Autorícese al Departamento Ejecutivo a realizar Llamado a ---------------------- Licitación Pública para otorgar en Concesión el Servicio … | in force 14 June 2026 |
 
 ## Source
 
